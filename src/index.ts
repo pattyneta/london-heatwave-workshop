@@ -17,7 +17,7 @@ import { printGoal, printPrompt } from './lib/print.js';
 const ai = createAiClient();
 
 console.log(chalk.cyan('\n☀️  London Heatwave Survival Bot'));
-console.log(chalk.gray(`Mode: ${process.env.DEMO_MODE === 'vertex' ? 'LIVE Gemini (Vertex AI)' : 'offline mock'}`));
+console.log(chalk.gray(`Mode: ${process.env.DEMO_MODE === 'vertex' ? 'LIVE Gemini (Gemini Enterprise Agent Platform)' : 'offline mock'}`));
 
 // 1) Text generation ---------------------------------------------------------
 const textPrompt = 'Give me three rules for surviving a London heatwave as a Node.js developer.';

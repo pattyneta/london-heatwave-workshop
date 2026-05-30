@@ -1,7 +1,7 @@
 # London Heatwave Survival Bot
 
 A funny 1-hour Node.js workshop that teaches the four core Gemini capabilities using
-Vertex AI / the Gemini Enterprise Agent Platform.
+the Gemini Enterprise Agent Platform.
 
 It runs in **mock mode by default**, so you can complete the entire workshop with **no
 Google Cloud account, no billing, and no internet**. When you're ready, flip a single
@@ -40,7 +40,7 @@ npm run check             # type-check only (tsc --noEmit), no API calls
 You're in mock mode if the output contains strings like `Mock Gemini says:` or
 `Operation: Stop Melting on the Central Line`.
 
-## Live mode (real Gemini on Vertex AI)
+## Live mode (real Gemini on the Gemini Enterprise Agent Platform)
 
 This calls a paid API (Gemini 2.5 Flash is very cheap, but it does require billing).
 One-time setup:
@@ -60,10 +60,10 @@ gcloud billing accounts list                        # copy your ACCOUNT_ID
 gcloud billing projects link YOUR_PROJECT_ID --billing-account=ACCOUNT_ID
 ```
 
-> You can also reuse an existing project. Enabling Vertex AI requires the project to have
+> You can also reuse an existing project. Enabling the platform requires the project to have
 > billing linked and your account to be Owner/Editor on it.
 
-### 3. Enable the Vertex AI API
+### 3. Enable the Gemini Enterprise Agent Platform API
 
 ```bash
 gcloud services enable aiplatform.googleapis.com --project YOUR_PROJECT_ID

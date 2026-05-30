@@ -5,7 +5,7 @@
  * that older style so you can contrast it with the modern `@google/genai` path
  * used everywhere else in this project (see src/clients/genaiClient.ts).
  *
- * It always talks to live Vertex AI (there is no mock here), so it needs a GCP
+ * It always talks to the live Gemini Enterprise Agent Platform (there is no mock here), so it needs a GCP
  * project + Application Default Credentials. Run with:  npm run legacy:vertex
  */
 import 'dotenv/config';

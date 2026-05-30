@@ -1,11 +1,12 @@
 /**
- * Live Gemini client (Vertex AI / Gemini Enterprise Agent Platform).
+ * Live Gemini client (Gemini Enterprise Agent Platform).
  *
  * Used only when DEMO_MODE=vertex. It talks to Gemini through the modern
  * `@google/genai` SDK. This is the file to read if you want to see real,
  * up-to-date Gemini-on-Vertex code for the four core capabilities.
  *
- * Requirements (see README): a GCP project with the Vertex AI API enabled,
+ * Requirements (see README): a GCP project with the Gemini Enterprise Agent
+ * Platform API (aiplatform.googleapis.com) enabled,
  * billing linked, and Application Default Credentials configured via
  * `gcloud auth application-default login`.
  */
@@ -33,7 +34,7 @@ export class GenAiVertexClient implements AiClient {
     const location = process.env.GOOGLE_CLOUD_LOCATION ?? 'us-central1';
     if (!project) throw new Error('GOOGLE_CLOUD_PROJECT is required when DEMO_MODE=vertex');
 
-    // `vertexai: true` routes calls through Vertex AI (using your GCP project +
+    // `vertexai: true` routes calls through the Gemini Enterprise Agent Platform (using your GCP project +
     // ADC) instead of the public Gemini API key endpoint.
     this.ai = new GoogleGenAI({ vertexai: true, project, location });
     this.model = process.env.GEMINI_MODEL ?? 'gemini-2.5-flash';
